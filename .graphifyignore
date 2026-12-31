@@ -1,0 +1,20 @@
+# Corpus do Graphify — somente código-fonte, documentação e configuração do projeto.
+# Exclui backups, PDFs oficiais, bases/exportações com dados pessoais e artefatos gerados.
+
+# Backups locais de fases anteriores
+backup_*/
+
+# Documentos oficiais em PDF (fontes primárias; não indexar dados pessoais)
+Listas/
+*.pdf
+
+# Bases de dados e exportações (dados pessoais / arquivos gerados)
+data/
+exportacoes/
+
+# Dados gerados embutidos no site (gerados por scripts/gerar_t3.py)
+js/data.js
+js/t3_data.js
+
+# Saídas e cache do próprio Graphify
+graphify-out/

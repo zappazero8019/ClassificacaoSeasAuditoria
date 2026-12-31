@@ -1,0 +1,56 @@
+{
+  "js/app.js": {
+    "mtime": 1798623949.0971177,
+    "seen": 1798726794.7997143,
+    "ast_hash": "1ea43caa5e4b572ee967762720991850",
+    "semantic_hash": "1ea43caa5e4b572ee967762720991850"
+  },
+  "js/t3.js": {
+    "mtime": 1798725551.7697988,
+    "seen": 1798726794.7997224,
+    "ast_hash": "2832ede0e0864c1d51bdff491ab4e502",
+    "semantic_hash": "2832ede0e0864c1d51bdff491ab4e502"
+  },
+  "js/tooltips.js": {
+    "mtime": 1798624315.088626,
+    "seen": 1798726794.799727,
+    "ast_hash": "214d4bb5a017bb7b7ddbe851c3d3a582",
+    "semantic_hash": "214d4bb5a017bb7b7ddbe851c3d3a582"
+  },
+  "scripts/gerar_t3.py": {
+    "mtime": 1798623849.8707812,
+    "seen": 1798726794.7997296,
+    "ast_hash": "9dc62dd445d4832f7d9f55ac0007db06",
+    "semantic_hash": "9dc62dd445d4832f7d9f55ac0007db06"
+  },
+  "scripts/testar_t3.py": {
+    "mtime": 1798624805.3076131,
+    "seen": 1798726794.7997327,
+    "ast_hash": "04c03d13cb19590a6a767df90188fdf1",
+    "semantic_hash": "04c03d13cb19590a6a767df90188fdf1"
+  },
+  "scripts/testes_t3_navegador.js": {
+    "mtime": 1798725552.075548,
+    "seen": 1798726794.7997353,
+    "ast_hash": "203850dbe6f483d6493c6018d8652468",
+    "semantic_hash": "203850dbe6f483d6493c6018d8652468"
+  },
+  "README.md": {
+    "mtime": 1798727185.853199,
+    "seen": 1798727310.2762177,
+    "ast_hash": "2c1facccb38822dc7837a7d60365f5a5",
+    "semantic_hash": "2c1facccb38822dc7837a7d60365f5a5"
+  },
+  "index.html": {
+    "mtime": 1798624842.2668452,
+    "seen": 1798726794.7997406,
+    "ast_hash": "1df0aad42e223f7d157c48f59a9df8a2",
+    "semantic_hash": "1df0aad42e223f7d157c48f59a9df8a2"
+  },
+  "AGENTS.md": {
+    "mtime": 1798727162.05118,
+    "seen": 1798727310.2762141,
+    "ast_hash": "f53b5fb45c3e3497b09edca5423b4699",
+    "semantic_hash": "f53b5fb45c3e3497b09edca5423b4699"
+  }
+}

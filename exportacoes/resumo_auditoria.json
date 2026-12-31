@@ -1,0 +1,223 @@
+{
+  "municipios": {
+    "FORTALEZA": {
+      "codigo": "10",
+      "nome": "Fortaleza",
+      "vagas": {
+        "ampla": 510,
+        "negro": 136,
+        "pcd": 34,
+        "total": 680
+      },
+      "habilitados": 1865,
+      "segmentos": {
+        "AMPLA": 1491,
+        "NEGRO": 294,
+        "PCD": 73,
+        "PCD E NEGRO": 7
+      },
+      "ocupacao": {
+        "AMPLA": 510,
+        "FORA": 1185,
+        "PCD": 34,
+        "NEGRO": 136
+      },
+      "status": {
+        "NOMEADO (T1)": 375,
+        "NÃO CONTEMPLADO EM T1/T2": 1330,
+        "CONVOCADO (T2)": 160
+      },
+      "flags": {
+        "dentro_vagas": 680,
+        "fora_vagas": 1185,
+        "t1": 375,
+        "t2": 160,
+        "nao_contemplados": 1330,
+        "negro_nota_ampla": 63,
+        "pcd_nota_ampla": 12,
+        "grupo_a": 26,
+        "grupo_b": 2,
+        "grupo_c": 28,
+        "grupo_d": 96,
+        "prejuizo_salto": 68,
+        "prejuizo_desloc": 28,
+        "bloco_difere_ocupacao": 30,
+        "mudou_modalidade": 80,
+        "concorrencia_dupla": 7
+      },
+      "chamados_por_ocupacao": {
+        "AMPLA": 431,
+        "PCD": 21,
+        "NEGRO": 83
+      },
+      "preenchimento_por_ocupacao": {
+        "AMPLA": {
+          "vagas": 510,
+          "chamados_alocados": 431
+        },
+        "NEGRO": {
+          "vagas": 136,
+          "chamados_alocados": 83
+        },
+        "PCD": {
+          "vagas": 34,
+          "chamados_alocados": 21
+        }
+      }
+    },
+    "JUAZEIRO DO NORTE": {
+      "codigo": "11",
+      "nome": "Juazeiro do Norte",
+      "vagas": {
+        "ampla": 107,
+        "negro": 28,
+        "pcd": 7,
+        "total": 142
+      },
+      "habilitados": 362,
+      "segmentos": {
+        "AMPLA": 268,
+        "NEGRO": 79,
+        "PCD": 11,
+        "PCD E NEGRO": 4
+      },
+      "ocupacao": {
+        "AMPLA": 107,
+        "FORA": 220,
+        "NEGRO": 28,
+        "PCD": 7
+      },
+      "status": {
+        "NOMEADO (T1)": 56,
+        "CONVOCADO (T2)": 66,
+        "NÃO CONTEMPLADO EM T1/T2": 240
+      },
+      "flags": {
+        "dentro_vagas": 142,
+        "fora_vagas": 220,
+        "t1": 56,
+        "t2": 66,
+        "nao_contemplados": 240,
+        "negro_nota_ampla": 18,
+        "pcd_nota_ampla": 2,
+        "grupo_a": 11,
+        "grupo_b": 0,
+        "grupo_c": 11,
+        "grupo_d": 11,
+        "prejuizo_salto": 0,
+        "prejuizo_desloc": 11,
+        "bloco_difere_ocupacao": 13,
+        "mudou_modalidade": 21,
+        "concorrencia_dupla": 4
+      },
+      "chamados_por_ocupacao": {
+        "AMPLA": 107,
+        "FORA": 2,
+        "NEGRO": 7,
+        "PCD": 6
+      },
+      "preenchimento_por_ocupacao": {
+        "AMPLA": {
+          "vagas": 107,
+          "chamados_alocados": 107
+        },
+        "NEGRO": {
+          "vagas": 28,
+          "chamados_alocados": 7
+        },
+        "PCD": {
+          "vagas": 7,
+          "chamados_alocados": 6
+        }
+      }
+    },
+    "SOBRAL": {
+      "codigo": "12",
+      "nome": "Sobral",
+      "vagas": {
+        "ampla": 107,
+        "negro": 28,
+        "pcd": 7,
+        "total": 142
+      },
+      "habilitados": 344,
+      "segmentos": {
+        "AMPLA": 275,
+        "NEGRO": 61,
+        "PCD": 7,
+        "PCD E NEGRO": 1
+      },
+      "ocupacao": {
+        "AMPLA": 107,
+        "FORA": 202,
+        "PCD": 7,
+        "NEGRO": 28
+      },
+      "status": {
+        "NOMEADO (T1)": 63,
+        "NÃO CONTEMPLADO EM T1/T2": 259,
+        "CONVOCADO (T2)": 22
+      },
+      "flags": {
+        "dentro_vagas": 142,
+        "fora_vagas": 202,
+        "t1": 63,
+        "t2": 22,
+        "nao_contemplados": 259,
+        "negro_nota_ampla": 6,
+        "pcd_nota_ampla": 1,
+        "grupo_a": 4,
+        "grupo_b": 1,
+        "grupo_c": 5,
+        "grupo_d": 39,
+        "prejuizo_salto": 34,
+        "prejuizo_desloc": 5,
+        "bloco_difere_ocupacao": 5,
+        "mudou_modalidade": 8,
+        "concorrencia_dupla": 1
+      },
+      "chamados_por_ocupacao": {
+        "AMPLA": 69,
+        "PCD": 3,
+        "NEGRO": 13
+      },
+      "preenchimento_por_ocupacao": {
+        "AMPLA": {
+          "vagas": 107,
+          "chamados_alocados": 69
+        },
+        "NEGRO": {
+          "vagas": 28,
+          "chamados_alocados": 13
+        },
+        "PCD": {
+          "vagas": 7,
+          "chamados_alocados": 3
+        }
+      }
+    }
+  },
+  "total": {
+    "dentro_vagas": 964,
+    "fora_vagas": 1607,
+    "t1": 494,
+    "t2": 248,
+    "nao_contemplados": 1829,
+    "negro_nota_ampla": 87,
+    "pcd_nota_ampla": 15,
+    "grupo_a": 41,
+    "grupo_b": 3,
+    "grupo_c": 44,
+    "grupo_d": 146,
+    "prejuizo_salto": 102,
+    "prejuizo_desloc": 44,
+    "bloco_difere_ocupacao": 48,
+    "mudou_modalidade": 109,
+    "concorrencia_dupla": 12,
+    "habilitados": 2571,
+    "vagas_total": 964,
+    "vagas_ampla": 724,
+    "vagas_negro": 192,
+    "vagas_pcd": 48
+  }
+}
